@@ -1,5 +1,5 @@
 <?php
-$pageTitle = 'Pioneers of contactless tech — Nearfield';
+$pageTitle = 'mountaindrew.php on Tiktok';
 $pageDescription = 'Background on Mario Cardullo, Charles Walton, and the Sony, Philips, and Nokia work that turned passive RFID into NFC.';
 require __DIR__ . '/includes/header.php';
 ?>

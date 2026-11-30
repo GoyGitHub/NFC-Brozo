@@ -56,7 +56,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 
-$pageTitle = 'Contact — Nearfield';
+$pageTitle = 'mountaindrew.php on Tiktok';
 $pageDescription = 'Write Andrew Brozo about the NFC field guide or the beep card study.';
 require __DIR__ . '/includes/header.php';
 $sent = flash('sent');

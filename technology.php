@@ -1,5 +1,5 @@
 <?php
-$pageTitle = 'How NFC works — Nearfield';
+$pageTitle = 'mountaindrew.php on Tiktok';
 $pageDescription = 'An infographic of passive NFC: the 13.56 MHz field, a batteryless chip, and the three steps of a beep card tap.';
 require __DIR__ . '/includes/header.php';
 ?>

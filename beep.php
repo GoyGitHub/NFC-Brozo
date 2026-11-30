@@ -1,5 +1,5 @@
 <?php
-$pageTitle = 'beep card — tap, ride, pay';
+$pageTitle = 'mountaindrew.php on Tiktok';
 $pageDescription = 'A product page for the beep card: stored value, MIFARE DESFire EV1, where it works, and what a tap replaces.';
 $bodyClass = 'page-ad';
 

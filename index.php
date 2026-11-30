@@ -1,5 +1,5 @@
 <?php
-$pageTitle = 'Nearfield — NFC, passive RFID, and the beep card';
+$pageTitle = 'mountaindrew.php on Tiktok';
 $pageDescription = 'An infographic field guide to near-field communication: how a batteryless chip works, who built it, and how the beep card uses it.';
 require __DIR__ . '/includes/header.php';
 ?>
