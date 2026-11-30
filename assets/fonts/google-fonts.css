@@ -1,0 +1,8 @@
+﻿/* Fraunces and Outfit bundled locally for offline use */
+@font-face { font-family: 'Fraunces'; src: url('../fonts/font-1.woff2') format('woff2'); font-style: normal; font-weight: 520; font-display: swap; }
+@font-face { font-family: 'Fraunces'; src: url('../fonts/font-2.woff2') format('woff2'); font-style: normal; font-weight: 640; font-display: swap; }
+@font-face { font-family: 'Fraunces'; src: url('../fonts/font-3.woff2') format('woff2'); font-style: italic; font-weight: 520; font-display: swap; }
+@font-face { font-family: 'Fraunces'; src: url('../fonts/font-4.woff2') format('woff2'); font-style: italic; font-weight: 640; font-display: swap; }
+@font-face { font-family: 'Outfit'; src: url('../fonts/font-5.woff2') format('woff2'); font-style: normal; font-weight: 360; font-display: swap; }
+@font-face { font-family: 'Outfit'; src: url('../fonts/font-6.woff2') format('woff2'); font-style: normal; font-weight: 470 580; font-display: swap; }
+@font-face { font-family: 'Outfit'; src: url('../fonts/font-7.woff2') format('woff2'); font-style: normal; font-weight: 680; font-display: swap; }
